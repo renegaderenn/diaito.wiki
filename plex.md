@@ -1,5 +1,8 @@
 Guide to help setup Plex streaming devices to use their full potential.
 
 
-
+## BROWSER
+Click Settings Icon
 ![](https://i.imgur.com/VwFEIAl.jpg)
+Click Quality > Change Quality to Maximum
+![](https://i.imgur.com/OWNN4X2.jpg)
