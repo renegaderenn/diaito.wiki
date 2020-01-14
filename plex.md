@@ -29,10 +29,11 @@ Click Quality > Change Quality to Maximum
     Allow Direct Stream - Enabled<br />
 
 ## Apple TV
-1.
+1. Open Settings
 
 ## Xbox
-1. 
+1. Open Settings
 
 ## Playstation
 Have had issues with the different Playstation apps not being able to Direct Play even with a fast enough connection.
+1. Open Settings
