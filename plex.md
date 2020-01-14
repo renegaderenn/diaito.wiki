@@ -36,7 +36,7 @@ Click Quality > Change Quality to Maximum
 
 ## iOS/iPadOS
 1. Open Hamburger menu (triple line)
-![](https://i.imgur.com/VfXFeQm.png)
+![](https://i.imgur.com/VfXFeQmm.png)
 2. Click Gear, top right
 3. Select Quality
 ![](https://i.imgur.com/TQhzGxJ.png)
