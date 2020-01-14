@@ -34,6 +34,12 @@ Click Quality > Change Quality to Maximum
 ## Xbox
 1. Open Settings
 
+## iOS/iPadOS
+1. Open Hamburger menu (triple line)
+2. Click Gear, top right
+3. Select Quality
+4. Remote Streaming > Maximum
+
 ## Playstation
 Have had issues with the different Playstation apps not being able to Direct Play even with a fast enough connection.
 1. Open Settings
