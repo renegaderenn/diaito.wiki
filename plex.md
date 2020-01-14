@@ -3,7 +3,7 @@ Guide to help setup Plex streaming devices to use their full potential.
 The 3 most important settings to look for are “Remote Quality”. “Local Quality”, and “Direct Play”. 
 
 * [Android TV](https://github.com/renegaderenn/diaito/wiki/plex-androidtv)
-* [Roku](https://github.com/renegaderenn/diaito/wiki/plex-androidtv)
+* [Roku](https://github.com/renegaderenn/diaito/wiki/plex-roku)
 
 ## BROWSER
 Click Settings Icon
