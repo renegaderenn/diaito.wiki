@@ -39,11 +39,11 @@ Click Quality > Change Quality to Maximum
 ![](https://i.imgur.com/VfXFeQml.png)
 2. Click Gear, top right
 3. Select Quality
-![](https://i.imgur.com/TQhzGxJ.png)
+![](https://i.imgur.com/TQhzGxJl.png)
 4. Remote Streaming
-![](https://i.imgur.com/GlJ35xd.png)
+![](https://i.imgur.com/GlJ35xdl.png)
 5. Select Maximum
-![](https://i.imgur.com/ZeS7V9S.png)
+![](https://i.imgur.com/ZeS7V9Sl.png)
 
 ## Playstation
 Have had issues with the different Playstation apps not being able to Direct Play even with a fast enough connection.
