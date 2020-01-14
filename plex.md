@@ -6,7 +6,8 @@ The 3 most important settings to look for are “Remote Quality”. “Local Qua
 * [Android TV](https://github.com/renegaderenn/diaito/wiki/plex#android-tv--nvidia-shield)
 * [Roku](https://github.com/renegaderenn/diaito/wiki/plex#roku-settings)
 * [Apple TV](https://github.com/renegaderenn/diaito/wiki/plex#browser)
-* Xbox
+* [Xbox](https://github.com/renegaderenn/diaito/wiki/plex#xbox)
+* [Playstation](https://github.com/renegaderenn/diaito/wiki/plex#playstation)
 
 ## BROWSER
 Click Settings Icon
