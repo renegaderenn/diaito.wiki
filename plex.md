@@ -16,13 +16,19 @@ Click Quality > Change Quality to Maximum
 ![](https://i.imgur.com/OWNN4X2.jpg)
 
 ## Android TV / NVIDIA SHIELD
-1.
+1. Open the Plex app and `click on your username` in the upper left corner.
+2. Open `Settings`
+3. Scroll down to `Video Quality` and use the following settings:<br />
+Adjust Automatically - Off  (If you experience video buffering, try setting this to “On”.<br />
+Home Streaming - Maximum<br />
+Remote Streaming - Maximum<br />
+Play Smaller Videos….. - On<br />
 
 ## Roku Settings
 
-1. Open the Plex app and click on your username in the upper left corner.
-2. Open Settings
-3. Open the “Videos” tab and use the following settings to stream 1080p and 4K videos:<br />
+1. Open the Plex app and `click on your username` in the upper left corner.
+2. Open `Settings`
+3. Open the `Videos` tab and use the following settings to stream 1080p and 4K videos:<br />
     Local Quality - Original<br />
     Remote Quality - Original<br />
     Direct Play - Auto or Enabled<br />
