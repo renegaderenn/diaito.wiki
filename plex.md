@@ -10,9 +10,9 @@ The 3 most important settings to look for are “Remote Quality”. “Local Qua
 * [Playstation](https://github.com/renegaderenn/diaito/wiki/plex#playstation)
 
 ## BROWSER
-Click Settings Icon
+Click `Settings` Icon
 ![](https://i.imgur.com/VwFEIAl.jpg)
-Click Quality > Change Quality to Maximum
+Click `Quality` > Change Quality to `Maximum`
 ![](https://i.imgur.com/OWNN4X2.jpg)
 
 ## Android TV / NVIDIA SHIELD
@@ -41,14 +41,14 @@ Play Smaller Videos….. - On<br />
 1. Open Settings
 
 ## iOS/iPadOS
-1. Open Hamburger menu (triple line)<br />
+1. Open `Hamburger menu` (triple line)<br />
 ![](https://i.imgur.com/VfXFeQml.png)
-2. Click Gear, top right<br />
-3. Select Quality<br />
+2. Click `Gear`, top right<br />
+3. Select `Quality`<br />
 ![](https://i.imgur.com/TQhzGxJl.png)
 4. Remote Streaming<br />
 ![](https://i.imgur.com/GlJ35xdl.png)
-5. Select Maximum<br />
+5. Select `Maximum`<br />
 ![](https://i.imgur.com/ZeS7V9Sl.png)
 
 ## Playstation
