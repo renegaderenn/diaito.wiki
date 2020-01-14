@@ -11,6 +11,9 @@ Click Settings Icon
 Click Quality > Change Quality to Maximum
 ![](https://i.imgur.com/OWNN4X2.jpg)
 
+## Android TV / NVIDIA SHIELD
+1.
+
 ## Roku Settings
 
 1. Open the Plex app and click on your username in the upper left corner.
