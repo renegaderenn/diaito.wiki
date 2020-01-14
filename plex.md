@@ -1,4 +1,4 @@
-Guide to help setup Plex streaming devices to use their full potential.
+Guide to help setup Plex streaming devices to use their full potential. For some reason the default settings has the quality turned way down and it's highly annoying.
 
 The 3 most important settings to look for are “Remote Quality”. “Local Quality”, and “Direct Play”. 
 
