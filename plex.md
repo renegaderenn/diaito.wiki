@@ -46,6 +46,7 @@ Play Smaller Videos….. - On<br />
 1. Open `Hamburger menu` (triple line)<br />
 ![](https://i.imgur.com/VfXFeQml.png)
 2. Click `Gear`, top right<br />
+![](https://i.imgur.com/tIHISZDl.png)
 3. Select `Quality`<br />
 ![](https://i.imgur.com/TQhzGxJl.png)
 4. Remote Streaming<br />
