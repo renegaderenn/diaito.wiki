@@ -26,3 +26,12 @@ Click Quality > Change Quality to Maximum
     Remote Quality - Original<br />
     Direct Play - Auto or Enabled<br />
     Allow Direct Stream - Enabled<br />
+
+## Apple TV
+1.
+
+## Xbox
+2. 
+
+## Playstation
+Have had issues with the different Playstation apps not being able to Direct Play even with a fast enough connection.
