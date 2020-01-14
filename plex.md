@@ -1,5 +1,6 @@
 Guide to help setup Plex streaming devices to use their full potential.
 
+The 3 most important settings to look for are “Remote Quality”. “Local Quality”, and “Direct Play”. 
 
 ## BROWSER
 Click Settings Icon
