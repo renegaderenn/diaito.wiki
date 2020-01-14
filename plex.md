@@ -6,7 +6,7 @@ The 3 most important settings to look for are `Remote Quality`. `Local Quality`,
 
 * [Browser](https://github.com/renegaderenn/diaito/wiki/plex#browser)
 * [Android TV](https://github.com/renegaderenn/diaito/wiki/plex#android-tv--nvidia-shield)
-* [Roku](https://github.com/renegaderenn/diaito/wiki/plex#roku-settings)
+* [Roku](https://github.com/renegaderenn/diaito/wiki/plex#roku)
 * [Apple TV](https://github.com/renegaderenn/diaito/wiki/plex#browser)
 * [Xbox](https://github.com/renegaderenn/diaito/wiki/plex#xbox)
 * [Playstation](https://github.com/renegaderenn/diaito/wiki/plex#playstation)
@@ -17,7 +17,7 @@ Click `Settings` Icon
 Click `Quality` > Change Quality to `Maximum`
 ![](https://i.imgur.com/OWNN4X2.jpg)
 
-## Android TV / NVIDIA SHIELD
+## ANDROID TV / NVIDIA SHIELD
 1. Open the Plex app and `click on your username` in the upper left corner.
 2. Open `Settings`
 3. Scroll down to `Video Quality` and use the following settings:<br />
@@ -26,7 +26,7 @@ Home Streaming - Maximum<br />
 Remote Streaming - Maximum<br />
 Play Smaller Videos….. - On<br />
 
-## Roku Settings
+## ROKU
 
 1. Open the Plex app and `click on your username` in the upper left corner.
 2. Open `Settings`
@@ -36,10 +36,10 @@ Play Smaller Videos….. - On<br />
     Direct Play - Auto or Enabled<br />
     Allow Direct Stream - Enabled<br />
 
-## Apple TV
+## APPLE TV
 1. Open Settings
 
-## Xbox
+## XBOX
 1. Open Settings
 
 ## iOS/iPadOS
@@ -53,7 +53,7 @@ Play Smaller Videos….. - On<br />
 5. Select `Maximum`<br />
 ![](https://i.imgur.com/ZeS7V9Sl.png)
 
-## Playstation
+## PLAYSTATION
 Have had issues with the different Playstation apps not being able to Direct Play even with a fast enough connection.
 1. Open Settings
 2. Push and hold `playstation` button on controller
