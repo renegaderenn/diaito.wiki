@@ -5,7 +5,7 @@ The 3 most important settings to look for are “Remote Quality”. “Local Qua
 * [Browser](https://github.com/renegaderenn/diaito/wiki/plex#browser)
 * [Android TV](https://github.com/renegaderenn/diaito/wiki/plex#android-tv--nvidia-shield)
 * [Roku](https://github.com/renegaderenn/diaito/wiki/plex#roku-settings)
-* Apple TV
+* [Apple TV](https://github.com/renegaderenn/diaito/wiki/plex#browser)
 * Xbox
 
 ## BROWSER
@@ -31,7 +31,7 @@ Click Quality > Change Quality to Maximum
 1.
 
 ## Xbox
-2. 
+1. 
 
 ## Playstation
 Have had issues with the different Playstation apps not being able to Direct Play even with a fast enough connection.
