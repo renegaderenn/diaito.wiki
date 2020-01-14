@@ -1,1 +1,0 @@
-## iOS / iPadOS / Mobile Settings
