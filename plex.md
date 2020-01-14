@@ -56,3 +56,6 @@ Play Smaller Videos….. - On<br />
 ## Playstation
 Have had issues with the different Playstation apps not being able to Direct Play even with a fast enough connection.
 1. Open Settings
+2. Push and hold `playstation` button on controller
+3. Select power off
+4. Use a real device
