@@ -45,7 +45,7 @@ Play Smaller Videos….. - On<br />
 
 ## iOS/iPadOS
 1. Open `Hamburger menu` (triple line)<br />
-![](https://i.imgur.com/VfXFeQml.png)
+![](https://i.imgur.com/VfXFeQmm.png)
 2. Click `Gear`, top right<br />
 ![](https://i.imgur.com/tIHISZDl.png)
 3. Select `Quality`<br />
