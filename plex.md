@@ -41,7 +41,7 @@ Play Smaller Videos….. - `On`<br />
 1. Select Username<br />
 ![](https://i.imgur.com/fdyatzG.png)
 2. Open `Settings`<br />
-![](https://i.imgur.com/ymFdxU0.jpg)
+![](https://i.imgur.com/Xpku2cu.jpg)
 3. Select `Internet Streaming`<br />
 ![](https://i.imgur.com/KYyDo06.png)
 4. Select `Maximum`<br />
