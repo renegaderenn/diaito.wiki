@@ -48,7 +48,10 @@ Play Smaller Videos….. - On<br />
 ![](https://i.imgur.com/vfKE32z.jpg)
 
 ## XBOX
-1. Open Settings
+1. Select Username (top left)
+2. Open Settings
+3. Select Video
+4. Remote/Online Quality > Original
 
 ## iOS/iPadOS
 1. Open `Hamburger menu` (triple line)<br />
