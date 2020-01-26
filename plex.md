@@ -23,9 +23,9 @@ Click `Quality` > Change Quality to `Maximum`
 2. Open `Settings`
 3. Scroll down to `Video Quality` and use the following settings:<br />
 Adjust Automatically - Off  (If you experience video buffering, try setting this to “On”.<br />
-Home Streaming - Maximum<br />
-Remote Streaming - Maximum<br />
-Play Smaller Videos….. - On<br />
+Home Streaming - `Maximum`<br />
+Remote Streaming - `Maximum`<br />
+Play Smaller Videos….. - `On`<br />
 
 ## ROKU
 
