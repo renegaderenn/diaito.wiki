@@ -40,11 +40,11 @@ Play Smaller Videos….. - On<br />
 ## APPLE TV
 1. Select Username<br />
 ![](https://i.imgur.com/fdyatzG.png)
-2. Open Settings<br />
+2. Open `Settings`<br />
 ![](https://i.imgur.com/ymFdxU0.jpg)
-3. Select Internet Streaming<br />
+3. Select `Internet Streaming`<br />
 ![](https://i.imgur.com/KYyDo06.png)
-4. Select Maximum<br />
+4. Select `Maximum`<br />
 ![](https://i.imgur.com/vfKE32z.jpg)
 
 ## XBOX
