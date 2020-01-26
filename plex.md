@@ -38,7 +38,14 @@ Play Smaller Videos….. - On<br />
     Allow Direct Stream - Enabled<br />
 
 ## APPLE TV
-1. Open Settings
+1. Select Username<br />
+![](https://i.imgur.com/V61G7Qfl.png)
+2. Open Settings<br />
+![](https://i.imgur.com/ymFdxU0l.jpg)
+3. Select Internet Streaming<br />
+![](https://i.imgur.com/KYyDo06l.png)
+4. Select Maximum<br />
+![](https://i.imgur.com/vfKE32zl.jpg)
 
 ## XBOX
 1. Open Settings
