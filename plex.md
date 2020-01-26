@@ -39,7 +39,7 @@ Play Smaller Videos….. - On<br />
 
 ## APPLE TV
 1. Select Username<br />
-![](https://i.imgur.com/V61G7Qfl.png)
+![](https://i.imgur.com/lS4XXwJl.png)
 2. Open Settings<br />
 ![](https://i.imgur.com/ymFdxU0l.jpg)
 3. Select Internet Streaming<br />
